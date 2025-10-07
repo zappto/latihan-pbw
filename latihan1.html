@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Latihan 1 Minggu 4</title>
+    </head>
+    <body>
+        <h1>Tabel</h1>
+        <br />
+
+        <!-- membuat tabel -->
+        <table border="1" width="600" cellpadding="10">
+            <!-- tabel heading -->
+            <thead>
+                <!-- tabel row -->
+                <tr>
+                    <th>Heading 1</th>
+                    <th>Heading 2</th>
+                    <th>Heading 3</th>
+                </tr>
+            </thead>
+            <!-- tabel body -->
+            <tbody>
+                <!-- tabel row -->
+                <tr>
+                    <td colspan="2" align="center">Row 1 col 1</td>
+                    <td>Row 1 col 3</td>
+                </tr>
+                <tr>
+                    <td>Row 2 col 1</td>
+                    <td>Row 2 col 2</td>
+                    <td rowspan="2">Row 2 col 3</td>
+                </tr>
+                <tr>
+                    <td>Row 3 col 1</td>
+                    <td>Row 3 col 2</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h1>Form</h1>
+
+        <!-- membuat form -->
+        <form>
+            <!-- membuat input text -->
+            <p>
+                Nama :
+                <input type="text" placeholder="silahkan di isi nama kamu" name="nama" />
+            </p>
+
+            <!-- membuat input radio -->
+            <p>Jenis Kelamin : <input type="radio" name="gender" value="l" /> Laki Laki <input type="radio" name="gender" value="p" /> Perempuan</p>
+
+            <!-- membuat input select dan option -->
+            <p>
+                Progdi :
+                <select name="Progdi">
+                    <option value="ti">Teknik Informatika</option>
+                    <option value="si">Sistem Informasi</option>
+                    <option value="dkv">Desai Komunikasi Visual</option>
+                </select>
+            </p>
+
+            <!-- membuat input text area -->
+            <p>
+                pertanyaan
+                <textarea rows="5" cols="20" placeholder="Silahkan isi "></textarea>
+            </p>
+
+            <!-- membuat input checkbox -->
+            <p>
+                <input type="checkbox" name="konfirmasi" checked />
+                Saya menyetujui dengan ketentuan yang berlaku
+            </p>
+
+            <!-- tombol untuk simpan dengan type submit -->
+            <button type="submit">Simpan</button>
+        </form>
+    </body>
+</html>

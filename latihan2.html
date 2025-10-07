@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Latihan 2</title>
+    </head>
+    <body>
+        <h1>Form Input Nilai</h1>
+        <!-- membuat form -->
+        <form>
+            <!-- membuat tabel -->
+            <table border="1" cellpadding="10" width="600">
+                <!-- membuat tabel head -->
+                <thead>
+                    <!-- membuat tabel row dan input text -->
+                    <tr>
+                        <td>NIM</td>
+                        <td>:</td>
+                        <td>
+                            <input type="text" placeholder="Silahkan isi NIM" name="nim" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Nilai Tugas</td>
+                        <td>:</td>
+                        <td>
+                            <input type="text" placeholder="Silahkan isi nilai Tugas" name="nilai-tugas" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Nilai UTS</td>
+                        <td>:</td>
+                        <td>
+                            <input type="text" placeholder="Silahkan isi nilai UTS" name="nilai-uts" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Nilai UAS</td>
+                        <td>:</td>
+                        <td>
+                            <input type="text" placeholder="Silahkan isi nilai UAS" name="nilai-uas" />
+                        </td>
+                    </tr>
+                </thead>
+                <!-- membuat tabel body -->
+                <tbody>
+                    <!-- membuat tabel button untuk submit -->
+                    <tr>
+                        <td colspan="3" align="center">
+                            <button type="submit">Simpan</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </form>
+
+        <br />
+
+        <!-- membuat tabel -->
+        <table border="1" cellpadding="10" width="600">
+            <!-- membuat tabel head -->
+            <thead>
+                <!-- membuar tabel row -->
+                <tr>
+                    <th rowspan="2">No</th>
+                    <th rowspan="2">NIM</th>
+                    <th rowspan="2">Nama</th>
+                    <th colspan="3">Nilai</th>
+                </tr>
+                <tr>
+                    <th>Tugas</th>
+                    <th>UTS</th>
+                    <th>UAS</th>
+                </tr>
+            </thead>
+            <!-- membuat tabel body -->
+            <tbody>
+                <!-- membuat tabel row -->
+                <tr>
+                    <td>1</td>
+                    <td>A11.2023.12345</td>
+                    <td>sapto</td>
+                    <td>60</td>
+                    <td>76</td>
+                    <td>90</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>A11.2023.12346</td>
+                    <td>gusty</td>
+                    <td>76</td>
+                    <td>88</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>A11.2023.12347</td>
+                    <td>humam</td>
+                    <td>96</td>
+                    <td>78</td>
+                    <td>75</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
